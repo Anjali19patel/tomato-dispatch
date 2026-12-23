@@ -19,6 +19,7 @@ function createApp(store=new Dispatch()){
  app.use('/docs',swagger.serve,swagger.setup(spec));
  app.use(express.static(path.join(__dirname,'public')));
  app.use(express.static(__dirname));
+ app.get('/',(_,res)=>res.sendFile(path.join(__dirname,'index.html')));
  app.post('/api/orders',route(req=>{const o=store.createOrder(req.get('Idempotency-Key'),req.body||{});wake();return o}));
  app.get('/api/orders/:id',route(req=>store.order(req.params.id)));
  app.post('/api/orders/:id/status',route(req=>{const o=store.transition(req.params.id,req.body?.status);wake();return o}));
@@ -63,7 +64,7 @@ function createApp(store=new Dispatch()){
 if(require.main===module){
  const service=createApp(new Dispatch(process.env.DB_PATH||path.join(__dirname,'tomato.db')));
  const port=Number(process.env.PORT||3003);
- const server=service.app.listen(port,'0.0.0.0',()=>console.log('Local dispatch demo at http://0.0.0.0:'+port));
+ const server=service.app.listen(port,'0.0.0.0',()=>console.log('Local dispatch demo at http://0.0.0:'+port));
  const stop=()=>server.close(()=>{service.close();process.exit(0)});
  process.on('SIGINT',stop);process.on('SIGTERM',stop);
 }
