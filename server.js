@@ -62,7 +62,7 @@ function createApp(store=new Dispatch()){
 if(require.main===module){
  const service=createApp(new Dispatch(process.env.DB_PATH||path.join(__dirname,'tomato.db')));
  // Local demonstration only. Authentication and verified payment ingestion are not included.
- const server=service.app.listen(Number(process.env.PORT||3003),'127.0.0.1',()=>console.log('Local dispatch demo at http://127.0.0.1:'+(process.env.PORT||3003)));
+ const server=service.app.listen(Number(process.env.PORT||3003),'127.0.0.1',()=>console.log('Local dispatch demo at http://0.0.0.0:'+(process.env.PORT||3003)));
  const stop=()=>server.close(()=>{service.close();process.exit(0)});
  process.on('SIGINT',stop);process.on('SIGTERM',stop);
 }
