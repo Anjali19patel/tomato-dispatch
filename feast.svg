@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" role="img" aria-label="Illustrated bowl of a fresh tomato meal">
+<defs>
+ <linearGradient id="b" x2=".8" y2="1"><stop stop-color="#f7e6cb"/><stop offset="1" stop-color="#c9946a"/></linearGradient>
+ <linearGradient id="r" x2="1" y2="1"><stop stop-color="#ff9670"/><stop offset="1" stop-color="#cf3924"/></linearGradient>
+ <radialGradient id="food"><stop stop-color="#f5c779"/><stop offset="1" stop-color="#d27b38"/></radialGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="9"/></filter>
+ <g id="leaf"><path d="M0 0c-19-18-10-34 3-40C15-25 16-9 0 0z" fill="#488653"/><path d="M0 0 3-32" stroke="#b2ce79" stroke-width="2"/></g>
+ <g id="slice"><circle r="24" fill="url(#r)" stroke="#ab3020" stroke-width="3"/><circle r="17" fill="#f57748"/><path d="m0 0 0-16m0 16 15 6M0 0-14 8" stroke="#ffd193" stroke-width="3"/><g fill="#ffe3a3"><ellipse cx="-8" cy="-7" rx="2" ry="4"/><ellipse cx="8" cy="-5" rx="2" ry="4"/><ellipse cy="10" rx="2" ry="4"/></g></g>
+</defs>
+<ellipse cx="265" cy="265" rx="181" ry="19" fill="#752714" opacity=".28" filter="url(#shadow)"/>
+<path d="M65 125c11 91 70 140 181 140 111 0 174-48 190-140z" fill="url(#b)" stroke="#b78d6b" stroke-width="3"/>
+<ellipse cx="250" cy="125" rx="186" ry="88" fill="#f7e7cf" stroke="#fff1dc" stroke-width="7"/>
+<ellipse cx="250" cy="126" rx="171" ry="76" fill="url(#food)"/>
+<g fill="#f6d998" stroke="#d79d52" stroke-width="1">
+ <ellipse cx="163" cy="105" rx="16" ry="6" transform="rotate(24 163 105)"/><ellipse cx="204" cy="147" rx="18" ry="6" transform="rotate(-22 204 147)"/>
+ <ellipse cx="290" cy="92" rx="19" ry="6" transform="rotate(25 290 92)"/><ellipse cx="338" cy="137" rx="19" ry="6" transform="rotate(-26 338 137)"/>
+ <ellipse cx="250" cy="170" rx="18" ry="6"/><ellipse cx="132" cy="139" rx="14" ry="5" transform="rotate(-20 132 139)"/>
+ <ellipse cx="255" cy="113" rx="19" ry="6" transform="rotate(30 255 113)"/><ellipse cx="309" cy="159" rx="17" ry="5" transform="rotate(20 309 159)"/>
+</g>
+<g><use href="#slice" transform="translate(168 131) scale(.9)"/><use href="#slice" transform="translate(221 91) scale(.9)"/>
+<use href="#slice" transform="translate(302 125)"/><use href="#slice" transform="translate(355 105) scale(.8)"/>
+<use href="#slice" transform="translate(275 165) scale(.8)"/></g>
+<g><use href="#leaf" transform="translate(193 115) rotate(-35)"/><use href="#leaf" transform="translate(239 143) rotate(65)"/>
+<use href="#leaf" transform="translate(317 102) rotate(32)"/><use href="#leaf" transform="translate(149 115) rotate(-65) scale(.8)"/>
+<use href="#leaf" transform="translate(331 159) rotate(76) scale(.8)"/></g>
+<g fill="#fff0be"><circle cx="194" cy="153" r="4"/><circle cx="278" cy="104" r="4"/><circle cx="237" cy="158" r="4"/><circle cx="339" cy="119" r="4"/><circle cx="151" cy="150" r="4"/></g>
+<path d="M99 178c42 30 95 43 151 43s116-14 157-44" fill="none" stroke="#fff2de" stroke-width="3" opacity=".7"/>
+</svg>

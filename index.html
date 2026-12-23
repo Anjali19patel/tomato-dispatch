@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f9f5ef">
+  <title>Tomato Dispatch · Delivery workspace</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="https://cdn.tailwindcss.com" async></script>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" onload="window.lucide && lucide.createIcons()" async></script>
+  <script src="/maps.js" defer></script><script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell nav">
+      <a class="brand" href="/" aria-label="Tomato Dispatch home">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 14c-9-6-20 0-20 12 0 10 8 18 20 18s20-8 20-18c0-12-11-18-20-12z" fill="#e24b32"/><path d="m24 16-11-5 8 1 3-9 3 9 9-3-8 8z" fill="#28664c"/></svg>
+        <span>Tomato <b>Dispatch</b><small>Delivery workspace</small></span>
+      </a>
+      <div class="nav-actions"><span class="demo-tag"><i></i> Local demo</span><a class="button outline" href="/docs/"><i data-lucide="book-open" aria-hidden="true"></i> API docs ↗</a></div>
+    </div>
+  </header>
+  <div class="rolebar"><div class="shell role-wrap">
+    <span class="role-label">Workspace</span>
+    <nav id="roles" aria-label="Role portals">
+      <button data-role="customer" aria-pressed="true">Customer</button>
+      <button data-role="restaurant" aria-pressed="false">Kitchen</button>
+      <button data-role="rider" aria-pressed="false">Rider</button>
+      <button data-role="admin" aria-pressed="false">Live ops</button>
+    </nav>
+  </div></div>
+  <main id="workspace" class="shell"></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="support-dialog">
+    <div class="dialog-head"><div><span class="eyebrow">DATABASE ASSISTANT</span><h2>Tomato support</h2></div>
+    <button id="close-support" class="icon-button" aria-label="Close support">×</button></div>
+    <label>Order<select id="support-order"></select></label>
+    <div class="chips" id="questions">
+      <button>Where is my order?</button><button>Why is it late?</button><button>Rider distance?</button>
+    </div>
+    <div id="answers" class="answers" aria-live="polite"></div>
+    <form id="support-form"><label>Question<input name="question" required placeholder="Ask about this order"></label><button class="button primary">Ask</button></form>
+  </dialog>
+  <footer class="shell footer">Tomato Dispatch <span>·</span> Local workflow prototype <span>·</span> Straight-line ETAs are estimates</footer>
+</body>
+</html>
